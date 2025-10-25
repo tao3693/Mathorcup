@@ -1,0 +1,110 @@
+{
+  "total_records": 11167,
+  "label_distribution": [
+    {
+      "label": "合理诉求",
+      "count": 9526,
+      "share": 0.8530491627115608
+    },
+    {
+      "label": "诉求偏高",
+      "count": 1472,
+      "share": 0.13181696068774065
+    },
+    {
+      "label": "严重超额",
+      "count": 169,
+      "share": 0.015133876600698487
+    }
+  ],
+  "gap_statistics": [
+    {
+      "label": "严重超额",
+      "count": 169,
+      "actual_mean": 214.9290532544379,
+      "actual_median": 177.53,
+      "gap_abs_mean": 1918.2303550295858,
+      "gap_abs_median": 1800.24,
+      "gap_abs_std": 626.0065229605513,
+      "gap_mean": -1918.2303550295858,
+      "gap_median": -1800.24,
+      "ratio_mean": 0.9076914629235594,
+      "ratio_median": 0.9102792595682598
+    },
+    {
+      "label": "合理诉求",
+      "count": 9526,
+      "actual_mean": 294.91043984883476,
+      "actual_median": 207.85,
+      "gap_abs_mean": 367.23647910980475,
+      "gap_abs_median": 215.9,
+      "gap_abs_std": 407.1664098253553,
+      "gap_mean": -367.23647910980475,
+      "gap_median": -215.9,
+      "ratio_mean": 0.538687653846964,
+      "ratio_median": 0.573989761610781
+    },
+    {
+      "label": "诉求偏高",
+      "count": 1472,
+      "actual_mean": 283.8428668478261,
+      "actual_median": 171.52499999999998,
+      "gap_abs_mean": 1307.5823845108696,
+      "gap_abs_median": 965.975,
+      "gap_abs_std": 882.0727021891872,
+      "gap_mean": -1307.5823845108696,
+      "gap_median": -965.975,
+      "ratio_mean": 0.8492547244214884,
+      "ratio_median": 0.8459603513925853
+    }
+  ],
+  "thresholds": {
+    "moderate": {
+      "quantile": 0.85,
+      "slope": 2.656739192259894,
+      "intercept": 218.4111425295557
+    },
+    "serious": {
+      "quantile": 0.98,
+      "slope": 3.9839718267258473,
+      "intercept": 790.2747790330014
+    }
+  },
+  "bin_summary": [
+    {
+      "actual_bin": "(0.739, 71.998]",
+      "actual_median": 39.585,
+      "count": 2234,
+      "gap_q85": 318.88199999999995,
+      "gap_q98": 794.0840000000011
+    },
+    {
+      "actual_bin": "(71.998, 148.462]",
+      "actual_median": 106.58,
+      "count": 2233,
+      "gap_q85": 548.832,
+      "gap_q98": 1267.564800000001
+    },
+    {
+      "actual_bin": "(148.462, 268.612]",
+      "actual_median": 200.15,
+      "count": 2233,
+      "gap_q85": 770.086,
+      "gap_q98": 1718.6152000000009
+    },
+    {
+      "actual_bin": "(268.612, 475.4]",
+      "actual_median": 355.08,
+      "count": 2233,
+      "gap_q85": 1057.708,
+      "gap_q98": 2222.4100000000008
+    },
+    {
+      "actual_bin": "(475.4, 3171.47]",
+      "actual_median": 676.335,
+      "count": 2234,
+      "gap_q85": 2056.817,
+      "gap_q98": 3437.537400000002
+    }
+  ]
+}

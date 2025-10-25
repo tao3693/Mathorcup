@@ -1,0 +1,98 @@
+{
+  "params": {
+    "moderate_quantile": 0.85,
+    "serious_quantile": 0.98,
+    "bin_count": 5
+  },
+  "scores": {
+    "total": 92.0,
+    "grade": "A",
+    "business": 100.0,
+    "statistical": 80.0,
+    "threshold": 100.0,
+    "application": 96.66666666666667
+  },
+  "label_distribution": {
+    "诉求偏高": {
+      "count": 1472,
+      "share": 0.13181696068774065
+    },
+    "合理诉求": {
+      "count": 9526,
+      "share": 0.8530491627115608
+    },
+    "严重超额": {
+      "count": 169,
+      "share": 0.015133876600698487
+    }
+  },
+  "details": {
+    "business_constraint": {
+      "reasonable_claims": {
+        "value": 0.8530491627115608,
+        "target": ">= 0.85",
+        "pass": true,
+        "description": "合理诉求占比"
+      },
+      "serious_excess": {
+        "value": 0.015133876600698487,
+        "target": "< 0.03",
+        "pass": true,
+        "description": "严重超额占比"
+      }
+    },
+    "statistical_properties": {
+      "诉求偏高": {
+        "mean": 1307.5823845108696,
+        "std": 882.0727021891877,
+        "cv": 0.67458288872494,
+        "count": 1472
+      },
+      "合理诉求": {
+        "mean": 367.23647910980475,
+        "std": 407.16640982535534,
+        "cv": 1.1087308396277578,
+        "count": 9526
+      },
+      "严重超额": {
+        "mean": 1918.2303550295853,
+        "std": 626.006522960551,
+        "cv": 0.32634585378089065,
+        "count": 169
+      }
+    },
+    "threshold_quality": {
+      "moderate": {
+        "quantile": 0.85,
+        "slope": 2.656739192259894,
+        "intercept": 218.4111425295557,
+        "r_squared": 0.9916813901883895,
+        "formula": "threshold = 2.657 * actual_payout + 218.411"
+      },
+      "serious": {
+        "quantile": 0.98,
+        "slope": 3.9839718267258473,
+        "intercept": 790.2747790330014,
+        "r_squared": 0.9888085434682247,
+        "formula": "threshold = 3.984 * actual_payout + 790.275"
+      }
+    },
+    "application_effect": {
+      "manual_review_workload": {
+        "value": 0.14695083728843913,
+        "target": "<= 0.15",
+        "description": "需要人工审核的占比"
+      },
+      "fast_claim_coverage": {
+        "value": 0.8530491627115608,
+        "target": ">= 0.85",
+        "description": "快速理赔覆盖率"
+      },
+      "risk_control": {
+        "value": 0.015133876600698487,
+        "target": "0.02 - 0.03",
+        "description": "严重超额识别率"
+      }
+    }
+  }
+}
